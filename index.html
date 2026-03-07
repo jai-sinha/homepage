@@ -7,25 +7,27 @@
 		<link rel="stylesheet" href="styles.css" />
 	</head>
 	<body>
-		<h1>Jai Sinha</h1>
-		<img src="image/headshot.jpeg" />
-		<section id="about">
-			<h2>About Me</h2>
-			<p>
-				Hello! I'm Jai Sinha, a recent UW–Madison graduate based in München with a B.S. in
-				Computer Sciences and two summers of software engineering experience at Tesla, where
-				I honed both my technical expertise and collaborative skills. I'm a driven
-				problem-solver and team player, with experience in Go, Python, C/C++, JS, Swift, SQL
-				and Java, and I'm excited to apply my skills to meaningful, impactful work! In my
-				free time, I love (American) football, cars, photography, video games, and cooking
-				:)
-			</p>
-		</section>
+		<div id="header">
+			<img id="headshot" src="image/headshot.jpeg" alt="Jai Sinha" />
+			<section id="about">
+				<h1>Jai Sinha</h1>
+				<h2>About Me</h2>
+				<p>
+					Hello! I'm Jai Sinha, a recent UW–Madison graduate based in München with a B.S.
+					in Computer Sciences and two summers of software engineering experience at
+					Tesla, where I honed both my technical expertise and collaborative skills. I'm a
+					driven problem-solver and team player, with experience in Go, Python, C/C++, JS,
+					Swift, SQL and Java, and I'm excited to apply my skills to meaningful, impactful
+					work! In my free time, I love (American) football, cars, photography, video
+					games, and cooking :)
+				</p>
+			</section>
+		</div>
 		<section id="projects">
 			<h2>Projects</h2>
 			<div id="project-cards">
 				<div class="card">
-					<!--<img src="openworld-thumbnail.png" alt="Open World Thumbnail" />-->
+					<div class="card-img-placeholder">coming soon</div>
 					<div class="container">
 						<h3>
 							<a target="_blank" href="https://openworld.jsinha.com">Open World</a>
@@ -34,7 +36,9 @@
 					</div>
 				</div>
 				<div class="card">
-					<img src="image/ls-thumbnail.jpeg" alt="Lebensmittel Thumbnail" />
+					<div class="card-img-icon">
+						<img src="image/ls-thumbnail.jpeg" alt="Lebensmittel" />
+					</div>
 					<div class="container">
 						<h3>
 							<a target="_blank" href="https://ls.jsinha.com">Lebensmittel</a>
@@ -43,18 +47,19 @@
 					</div>
 				</div>
 				<div class="card">
-					<img src="image/portfolio.jpeg" alt="Portfolio Thumbnail" />
+					<img class="card-img" src="image/portfolio.jpeg" alt="Photography Portfolio" />
 					<div class="container">
 						<h3>
-							<a href="jai-sinha.github.io/portfolio-react">Photography Portfolio</a>
+							<a target="_blank" href="https://jai-sinha.github.io/portfolio-react"
+								>Photography Portfolio</a
+							>
 						</h3>
-						<p>My photography portfolio.</p>
+						<p>My photography portfolio (and first website!).</p>
 					</div>
 				</div>
 			</div>
 		</section>
 		<section id="links">
-			<h2>Links</h2>
 			<a href="https://github.com/jai-sinha" target="_blank" rel="noopener">
 				<img src="icon/github.svg" alt="GitHub" width="50" height="48" class="icon" />
 			</a>
