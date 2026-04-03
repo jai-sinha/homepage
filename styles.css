@@ -97,6 +97,7 @@ a {
 
 .card-img-icon img {
 	width: 50%;
+	border-radius: 20%;
 }
 
 .card .container {
